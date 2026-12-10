@@ -1,0 +1,1 @@
+<?php get_header(); ?><main id="contenuto" class="archive-wrap"><div class="container narrow error-page"><span class="eyebrow">ERRORE 404</span><h1>Questa pagina<br><em>non esiste.</em></h1><a class="button button-primary" href="<?php echo esc_url(home_url('/')); ?>">Torna alla home ↗</a></div></main><?php get_footer(); ?>
